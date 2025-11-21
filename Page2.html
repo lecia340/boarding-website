@@ -1,0 +1,149 @@
+<html>
+<head>
+    <title>Apply for Boarding</title>
+
+    <style>
+        body {
+            font-family: 'Verdana', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #7fe6e6, #d9f8ff);
+        }
+
+        h3 {
+            text-align: center;
+            font-family: 'Georgia', serif;
+        }
+
+        .page-title {
+            padding-top: 30px;
+            color: #4B0082;
+        }
+
+        .back-link {
+            font-size: 14px;
+            color: black;
+            padding-left: 380px;
+            text-decoration: underline;
+        }
+
+        .main-form {
+            width: 50%;
+            margin: auto;
+            background: #65E1D3;
+            padding: 20px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.5);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .tc-link,
+        .contact-link {
+            color: black;
+            font-size: 14px;
+            text-decoration: underline;
+        }
+
+        .tc-link:hover,
+        .contact-link:hover {
+            color: blue;
+        }
+
+        select,
+        input[type="text"] {
+            width: 100%;
+            padding: 5px;
+            margin-bottom: 10px;
+        }
+
+        .apply-btn {
+            padding: 10px 20px;
+            background: #00796B;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+
+<body>
+    <br><br>
+
+    <h3 class="page-title"><b>Page 2</b></h3>
+
+    <a href="Page1.html" class="back-link">Back to Student Main</a>
+
+    <h3>Apply for Boarding</h3>
+
+    <form class="main-form">
+
+        <table>
+            <tr>
+                <!-- Terms & Conditions link -->
+                <td style="vertical-align:top; padding-top:10px;">
+                    <a href="" class="tc-link">TERMS & CONDITIONS</a>
+                </td>
+
+                <!-- Middle Section -->
+                <td style="width:40%; vertical-align:top; padding-left:20px;">
+
+                    <label>Preferred Hall/Residence</label><br>
+                    <select>
+                        <option>Lionel</option>
+                        <option>Mavis</option>
+                        <option>St. Grayside</option>
+                    </select>
+					<br /><br />
+                    <label>First Name</label><br>
+                    <input type="text"><br><br>
+
+                    <label>Surname</label><br>
+                    <input type="text"><br><br>
+
+                    <label>Middle Initial</label><br>
+                    <input type="text"><br><br>
+
+                    <label>Gender</label><br>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <br><br>
+
+                    <label>Known Ailments (select all that apply)</label><br>
+                    <input type="checkbox"> Wet hands<br>
+                    <input type="checkbox"> Smelly feet<br>
+                    <input type="checkbox"> Dry Eyes<br>
+                    <input type="checkbox"> Bright lights allergy<br><br>
+
+                    <input type="checkbox"> I have read & agree to the 
+                    <a href="" class="tc-link">Terms & Conditions</a>
+                    <br><br>
+                </td>
+
+                <!-- Right side help text -->
+                <td style="width:30%; vertical-align:top; padding-left:20px;">
+                    Any questions?
+                    <p style="font-size:14px;">
+                        Any member of<br>
+                        our student<br>
+                        services team<br>
+                        will be happy to<br>
+                        help
+                    </p>
+
+                    <a href="" class="contact-link">Contact Us</a>
+                </td>
+            </tr>
+        </table>
+
+        <button class="apply-btn">APPLY</button>
+
+    </form>
+
+</body>
+</html>

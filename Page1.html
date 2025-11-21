@@ -1,0 +1,103 @@
+<html>
+<head>
+    <title>Student Information</title>
+
+    <style>
+        body {
+            font-family: 'Verdana', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #7fe6e6, #d9f8ff);
+        }
+
+        /* Headings */
+        .title, .subtitle {
+            text-align: center;
+            color: #4B0082;
+            font-family: 'Georgia', serif;
+        }
+
+        .title {
+            padding-top: 30px;
+        }
+
+        /* Table layout */
+        .main-table {
+            margin: auto;
+        }
+
+        /* Left content box */
+        .left-box {
+            width: 350px;
+            vertical-align: top;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        /* Image */
+        .student-img {
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            border-radius: 6px;
+        }
+
+        /* Hover link */
+        .hover-link {
+            color: black;
+            text-decoration: underline;
+        }
+
+        .hover-link:hover {
+            color: blue;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h3 class="title"><b>Page 1</b></h3>
+    <h3 class="subtitle">Information for Current Students</h3>
+
+    <table class="main-table">
+        <tr>
+            <td class="left-box">
+
+                <label><b>Academic Resources</b></label>
+                <ul>
+                    <li>Handbook
+                        <ul>
+                            <li>Undergrad</li>
+                            <li>Graduate</li>
+                        </ul>
+                    </li>
+                    <li>Module Selection Guide</li>
+                </ul>
+
+                <label><b>Student Services</b></label>
+                <ul>
+                    <li>Accommodation</li>
+                    <li>Admissions</li>
+                    <li>Financial Aid</li>
+                    <li>Graduation</li>
+                    <li>Medical Centre</li>
+                </ul>
+
+                <label><b>Online Applications</b></label>
+                <ul>
+                    <li>Add/Drop</li>
+                    <li><a href="Page2.html" class="hover-link">Boarding</a></li>
+                    <li>Medical Centre Appointment</li>
+                    <li>Fee Payment</li>
+                </ul>
+
+            </td>
+
+            <td style="padding:20px;">
+                <img src="student.png" width="350" height="300" class="student-img">
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
